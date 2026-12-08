@@ -72,10 +72,8 @@ https://cloud.tvomix.com/CUMBIAMIX/index.m3u8
 #EXTINF:-1 tvg-id="Canal.TyC.Sports.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TyC.png?raw=true" group-title="Deportes",TyC Sports 
 https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8
 
-
 #EXTINF:-1 tvg-id="TyC Sports Fan" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TyC.png?raw=true" group-title="Deportes",TyC Sports Fan
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
-
 
 #EXTINF:-1 tvg-id="ESPNPremium.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-title="Deportes",ESPN Premium
 http://190.128.214.97:64333/play/a02i/index.m3u8
@@ -122,13 +120,11 @@ http://23.237.104.106:8080/USA_NBA/index.m3u8
 #EXTINF:-1 tvg-id="FIFAPlus.uk@HispanicAmerica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Deportes",FIFA+
 https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
 
-
 #EXTINF:-1 tvg-ID="Red Bull TV" tvg-logo="https://cdn.freebiesupply.com/logos/large/2x/red-bull-tv-logo-png-transparent.png?raw=true" tvg-name="Red Bull TV" group-title="Deportes",Red Bull TV
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8?xtreamiptv.m3u8
 
 #EXTINF:-1 tvg-id="DeporTV.ar@SD" tvg-logo="https://i.imgur.com/THk9ARS.png" group-title="🇦🇷 Argentina",DeporTV (1080p)
 http://158.172.155.130:8000/play/a09y/index.m3u8
-
 
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/h88IKJCItR4KafxYzqfMphDkLzXdREH24qDrW-CzFMedCCjBl4D2baR3xWF48tOkNltM6MM9hA=s900-c-k-c0x00ffffff-no-rj" group-title="Deportes",Claro Sports
 http://181.205.130.194:4000/play/a06o
@@ -136,6 +132,11 @@ http://181.205.130.194:4000/play/a06o
 
 #EXTINF:-1 tvg-id="CanalClaro.cl@SD" tvg-logo="https://images.pluto.tv/channels/68224482c5d53e1351aaf2f2/colorLogoPNG_1751655767455.png" group-title="Variedades",Canal Claro
 http://168.196.127.137:6001/play/a04l/index.m3u8
+
+EXTINF:0 group-title="Deportes",Claro Sports 2 HD
+#EXTGRP:Deportes
+#EXTVLCOPT:network-caching=1000
+http://168.232.168.242:4000/play/a03h/index.m3u8
 
 #EXTINF:-1 group-title="-",ESPN 1
 http://200.48.65.77:8000/play/a026
@@ -190,6 +191,11 @@ http://capitan.salami.dtwscesp1.top:8080/es8401756727989316/b6d1c2cb36a4/76443
 
 #EXTINF:-1 tvg-id="DAZN2.es" tvg-name="DAZN 2" tvg-logo="http://imgfz.com/i/Y1ltIru.jpeg" group-title="Deportes" tvg-group="Deportes",DAZN 2
 http://capitan.salami.dtwscesp1.top:8080/es8401756727989316/b6d1c2cb36a4/76446
+
+EXTINF:0 group-title="Deportes",Golf Channel HD
+#EXTGRP:Deportes
+#EXTVLCOPT:network-caching=1000
+http://168.232.168.242:4000/play/a01z/index.m3u8
 
 # --- Infantiles ---
 
@@ -252,6 +258,11 @@ http://45.134.141.161:2200/ARG/Tooncast/index.m3u8
 
 #EXTINF:-1 tvg-id="PlimPlim.ar@SD" tvg-logo="https://i.imgur.com/MYc8srh.png" group-title="🇦🇷 Argentina",Plim Plim (1080p)
 http://45.70.168.162:1503/play/a02a/index.m3u8
+
+EXTINF:0 group-title="Infantiles",Nat Geo Kids
+#EXTGRP:Infantiles
+#EXTVLCOPT:network-caching=1000
+http://168.232.168.242:4000/play/a02h/index.m3u8
 
 # --- Cine ---
 
@@ -517,6 +528,36 @@ http://latinostream.xyz:80/live/USm9Dmft32/AwfRDr5VeB/1036027.m3u8
 #EXTINF:-1 tvg-id="Food Network" tvg-name="FOOD NETWORK" tvg-logo="https://i.ibb.co/M5K5qqmc/Food-Net-Logo.jpg" group-title="Entretenimiento" tvg-group="Entretenimiento",FOOD NETWORK
 http://playtvch.lat:2082/Frankyvarela/91682929262/6348
 
+EXTINF:0 group-title="Documentales",Discovery Science
+#EXTGRP:Documentales
+#EXTVLCOPT:network-caching=1000
+http://168.232.168.242:4000/play/a014/index.m3u8
+
+#EXTINF:0 group-title="Documentales",Discovery ID HD
+#EXTGRP:Documentales
+#EXTVLCOPT:network-caching=1000
+http://168.232.168.242:4000/play/a013/index.m3u8
+
+#EXTINF:0 group-title="Documentales",Discovery World HD
+#EXTGRP:Documentales
+#EXTVLCOPT:network-caching=1000
+http://168.232.168.242:4000/play/a017/index.m3u8
+
+#EXTINF:0 group-title="Documentales",Discovery Turbo
+#EXTGRP:Documentales
+#EXTVLCOPT:network-caching=1000
+http://168.232.168.242:4000/play/a016/index.m3u8
+
+#EXTINF:0 group-title="Documentales",Discovery Civilization
+#EXTGRP:Documentales
+#EXTVLCOPT:network-caching=1000
+http://168.232.168.242:4000/play/a011/index.m3u8
+
+#EXTINF:0 group-title="Documentales",Discovery Hogar y Salud
+#EXTGRP:Documentales
+#EXTVLCOPT:network-caching=1000
+http://168.232.168.242:4000/play/a012/index.m3u8
+
 # --- Musica ---
 
 #EXTINF:-1 tvg-id="HTV.us@Argentina" tvg-logo="https://i.imgur.com/NlKFNHS.png" group-title="Music",HTV Argentina (720p)
@@ -576,6 +617,34 @@ https://5e50264bd6766.streamlock.net/canal11ury/videocanal11ury/playlist.m3u8
 #EXTINF:-1 tvg-id="DesdeElSurTV.uy@SD" tvg-logo="https://i.imgur.com/y3vNkEU.jpeg" group-title="🇺🇾 Uruguay",Desde El Sur TV
 https://stmv.gmpro.top/surtv/surtv/playlist.m3u8
 
-
 #EXTINF:-1 tvg-id="TVUniversalUruguay.uy@SD" tvg-logo="https://i.imgur.com/KD4aZ7W.jpeg" group-title="🇺🇾 Uruguay",TV Universal Uruguay
 https://stream.universal.org.uy/hls/0/stream.m3u8
+
+# --- Brasil ---
+
+#EXTINF:-1 tvg-id="tv.cultura.br" tvg-name="TV Cultura" group-title="01 - TV Aberta",TV Cultura
+https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
+
+#EXTINF:-1 tvg-name="Rede Brasil" group-title="01 - TV Aberta",Rede Brasil
+https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8
+
+#EXTINF:-1 tvg-name="TVE RS" group-title="01 - TV Aberta",TVE RS
+http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8
+
+#EXTINF:-1 group-title="Abertos",SBT Nacional
+https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
+
+#EXTINF:-1 tvg-logo="http://s17.postimg.org/w75u3yg1n/globo2.png" group-title="TV ABERTA",GLOBO SP 
+http://95.211.149.215:8081/look/sptv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://s32.postimg.org/5fmicyl3p/SBT1.png" group-title="",SBT HD 
+http://srv6.zoeweb.tv:1935/z343-live/stream/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://s15.postimg.org/nvhe10jzb/band3.png Band" group-title="TV ABERTA",BAND SP 
+http://5.79.68.138:8081/look/band/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://lut.im/sR9hSAYmhq/eyVOxg3CkXmhVvFZ.png" group-title="CANAL ABERTO",REDETV HD 
+http://evp.mm.uol.com.br:1935/redetv1/redetv1/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://rederecord.r7.com/files/2011/08/recordHD1.jpg" group-title="canal aberto", RECORD HD 
+http://tvvitoria2.viacast.tv/livepl/tvvitoria_2_original.m3u8
