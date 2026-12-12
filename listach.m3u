@@ -197,6 +197,12 @@ EXTINF:0 group-title="Deportes",Golf Channel HD
 #EXTVLCOPT:network-caching=1000
 http://168.232.168.242:4000/play/a01z/index.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES | F1" tvg-logo="http://redworld.pro:8880/images/1a13829ef621f7393ece854690b87731.png" group-title="Deportes
+http://starlatino.tv:8880/Gx30848633/Ct4Fh7pGvUkq/167742
+
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES | GOLF CHANNEL" tvg-logo="http://redworld.pro:8880/images/89b80113c1ed34f36bfe6936fcf5ed20.png" group-title="Deportes
+http://starlatino.tv:8880/Gx30848633/Ct4Fh7pGvUkq/167746 
+
 # --- Infantiles ---
 
 #EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@SouthAtlanticHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Animation;Kids",Cartoon Network Latin America
@@ -557,6 +563,45 @@ http://168.232.168.242:4000/play/a011/index.m3u8
 #EXTGRP:Documentales
 #EXTVLCOPT:network-caching=1000
 http://168.232.168.242:4000/play/a012/index.m3u8
+
+#EXTINF:-1 tvg-id="DiscoveryChannel.pe" tvg-name="Discovery Channel HD" tvg-logo="http://redworld.pro:8880/images/12a8ebd221c1cc385dc020a7d31e8cce.png" group-title="⭐️ CULTURA",Discovery Channel HD
+http://starlatino.tv:8880/Gx30848633/Ct4Fh7pGvUkq/318603
+
+#EXTINF:-1 tvg-id="DiscoveryChannel.pe" tvg-name="Discovery Channel SD" tvg-logo="http://redworld.pro:8880/images/12a8ebd221c1cc385dc020a7d31e8cce.png" group-title="⭐️ CULTURA",Discovery Channel SD
+http://starlatino.tv:8880/Gx30848633/Ct4Fh7pGvUkq/318604
+
+#EXTINF:-1 tvg-id="" tvg-name="Discovery Home & Health HD" tvg-logo="http://redworld.pro:8880/images/980dba9f836545ed57db65c90a92b7a7.png" group-title="⭐️ CULTURA",Discovery Home & Health HD
+http://starlatino.tv:8880/Gx30848633/Ct4Fh7pGvUkq/318605
+
+#EXTINF:-1 tvg-id="" tvg-name="Discovery Home & Health SD" tvg-logo="http://redworld.pro:8880/images/980dba9f836545ed57db65c90a92b7a7.png" group-title="⭐️ CULTURA",Discovery Home & Health SD
+http://starlatino.tv:8880/Gx30848633/Ct4Fh7pGvUkq/318606
+
+#EXTINF:-1 tvg-id="" tvg-name="Discovery Investigation HD" tvg-logo="http://redworld.pro:8880/images/b77369bd453a2ebf8b5391cfac3ab24a.png" group-title="⭐️ CULTURA",Discovery Investigation HD
+http://starlatino.tv:8880/Gx30848633/Ct4Fh7pGvUkq/318607
+
+#EXTINF:-1 tvg-id="" tvg-name="DISCOVERY Science" tvg-logo="http://redworld.pro:8880/images/d69e2b874961c77fcc63cc7798a56b85.png" group-title="⭐️ CULTURA",DISCOVERY Science
+http://starlatino.tv:8880/Gx30848633/Ct4Fh7pGvUkq/318608
+
+#EXTINF:-1 tvg-id="" tvg-name="DISCOVERY Theater HD" tvg-logo="http://redworld.pro:8880/images/a109eebfce6f68ed725f7fa89a059728.png" group-title="⭐️ CULTURA",DISCOVERY Theater HD
+http://starlatino.tv:8880/Gx30848633/Ct4Fh7pGvUkq/318609
+
+#EXTINF:-1 tvg-id="" tvg-name="DISCOVERY Theater" tvg-logo="http://redworld.pro:8880/images/a109eebfce6f68ed725f7fa89a059728.png" group-title="⭐️ CULTURA",DISCOVERY Theater
+http://starlatino.tv:8880/Gx30848633/Ct4Fh7pGvUkq/318610
+
+#EXTINF:-1 tvg-id="" tvg-name="DISCOVERY Turbo HD" tvg-logo="http://redworld.pro:8880/images/1463afaef86d27073fa41c8053a853a4.png" group-title="⭐️ CULTURA",DISCOVERY Turbo HD
+http://starlatino.tv:8880/Gx30848633/Ct4Fh7pGvUkq/318611
+
+#EXTINF:-1 tvg-id="" tvg-name="DISCOVERY World SD" tvg-logo="http://redworld.pro:8880/images/8cd8bfde4f3359975e55ffef11065a50.png" group-title="⭐️ CULTURA",DISCOVERY World SD
+http://starlatino.tv:8880/Gx30848633/Ct4Fh7pGvUkq/318612
+
+#EXTINF:-1 tvg-id="" tvg-name="DISCOVERY World HD" tvg-logo="http://redworld.pro:8880/images/8cd8bfde4f3359975e55ffef11065a50.png" group-title="⭐️ CULTURA",DISCOVERY World HD
+http://starlatino.tv:8880/Gx30848633/Ct4Fh7pGvUkq/318613
+
+#EXTINF:-1 tvg-id="" tvg-name="Discovery Familia FHD" tvg-logo="http://redworld.pro:8880/images/b7664c449eaa2b5da315f071351f39e7.png" group-title="⭐️ CULTURA",Discovery Familia FHD
+http://starlatino.tv:8880/Gx30848633/Ct4Fh7pGvUkq/318614
+
+#EXTINF:-1 tvg-id="" tvg-name="Discovery Familia HD" tvg-logo="http://redworld.pro:8880/images/b7664c449eaa2b5da315f071351f39e7.png" group-title="⭐️ CULTURA",Discovery Familia HD
+http://starlatino.tv:8880/Gx30848633/Ct4Fh7pGvUkq/318615
 
 # --- Musica ---
 
