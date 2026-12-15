@@ -124,17 +124,6 @@ http://capitan.salami.dtwscesp1.top:8080/es8401756727989316/b6d1c2cb36a4/76443
 #EXTINF:-1 tvg-id="DAZN2.es" tvg-name="DAZN 2" tvg-logo="http://imgfz.com/i/Y1ltIru.jpeg" group-title="Deportes" tvg-group="Deportes",DAZN 2
 http://capitan.salami.dtwscesp1.top:8080/es8401756727989316/b6d1c2cb36a4/76446
 
-EXTINF:-1 group-title="Deportes",Golf Channel HD
-#EXTGRP:Deportes
-#EXTVLCOPT:network-caching=1000
-http://168.232.168.242:4000/play/a01z/index.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="DEPORTES | F1" tvg-logo="http://redworld.pro:8880/images/1a13829ef621f7393ece854690b87731.png" group-title="Deportes
-http://starlatino.tv:8880/Gx30848633/Ct4Fh7pGvUkq/167742
-
-#EXTINF:-1 tvg-id="" tvg-name="DEPORTES | GOLF CHANNEL" tvg-logo="http://redworld.pro:8880/images/89b80113c1ed34f36bfe6936fcf5ed20.png" group-title="Deportes
-http://starlatino.tv:8880/Gx30848633/Ct4Fh7pGvUkq/167746 
-
 # --- Infantiles ---
 
 #EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@SouthAtlanticHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Animation;Kids",Cartoon Network Latin America
