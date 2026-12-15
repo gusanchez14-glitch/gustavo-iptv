@@ -633,29 +633,10 @@ https://stream.universal.org.uy/hls/0/stream.m3u8
 
 # --- Brasil ---
 
-#EXTINF:-1 tvg-id="tv.cultura.br" tvg-name="TV Cultura" group-title="01 - TV Aberta",TV Cultura
+#EXTINF:-1 tvg-id="tv.cultura.br" tvg-name="TV Cultura" group-title="01 - Brasil",TV Cultura
 https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 
-#EXTINF:-1 tvg-name="Rede Brasil" group-title="01 - TV Aberta",Rede Brasil
+#EXTINF:-1 tvg-name="Rede Brasil" group-title="01 - Brasil",Rede Brasil
 https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8
 
-#EXTINF:-1 tvg-name="TVE RS" group-title="01 - TV Aberta",TVE RS
-http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8
 
-#EXTINF:-1 group-title="Abertos",SBT Nacional
-https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
-
-#EXTINF:-1 tvg-logo="http://s17.postimg.org/w75u3yg1n/globo2.png" group-title="TV ABERTA",GLOBO SP 
-http://95.211.149.215:8081/look/sptv/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="http://s32.postimg.org/5fmicyl3p/SBT1.png" group-title="",SBT HD 
-http://srv6.zoeweb.tv:1935/z343-live/stream/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="http://s15.postimg.org/nvhe10jzb/band3.png Band" group-title="TV ABERTA",BAND SP 
-http://5.79.68.138:8081/look/band/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://lut.im/sR9hSAYmhq/eyVOxg3CkXmhVvFZ.png" group-title="CANAL ABERTO",REDETV HD 
-http://evp.mm.uol.com.br:1935/redetv1/redetv1/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="http://rederecord.r7.com/files/2011/08/recordHD1.jpg" group-title="canal aberto", RECORD HD 
-http://tvvitoria2.viacast.tv/livepl/tvvitoria_2_original.m3u8
