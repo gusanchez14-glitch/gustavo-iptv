@@ -115,30 +115,6 @@ http://168.196.127.137:6001/play/a04l/index.m3u8
 #EXTVLCOPT:network-caching=1000
 http://168.232.168.242:4000/play/a03h/index.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="DSports",DSports
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/312.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="DSports",DSports +
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/314.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="DSports",DSports 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/315.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="DSports",DSports 2 HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/317.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="DSports",DSports HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/324.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="DSports",DSports HD [Opc.2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/1144.m3u8
-
 #EXTINF:-1 tvg-id="DAZNLALIGA.es" tvg-name="DAZN LA LIGA" tvg-logo="http://imgfz.com/i/Y1ltIru.jpeg" group-title="Deportes" tvg-group="Deportes",DAZN LA LIGA
 http://capitan.salami.dtwscesp1.top:8080/es8401756727989316/b6d1c2cb36a4/76307
 
@@ -148,7 +124,7 @@ http://capitan.salami.dtwscesp1.top:8080/es8401756727989316/b6d1c2cb36a4/76443
 #EXTINF:-1 tvg-id="DAZN2.es" tvg-name="DAZN 2" tvg-logo="http://imgfz.com/i/Y1ltIru.jpeg" group-title="Deportes" tvg-group="Deportes",DAZN 2
 http://capitan.salami.dtwscesp1.top:8080/es8401756727989316/b6d1c2cb36a4/76446
 
-EXTINF:0 group-title="Deportes",Golf Channel HD
+EXTINF:-1 group-title="Deportes",Golf Channel HD
 #EXTGRP:Deportes
 #EXTVLCOPT:network-caching=1000
 http://168.232.168.242:4000/play/a01z/index.m3u8
