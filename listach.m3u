@@ -624,9 +624,6 @@ https://stmv.gmpro.top/surtv/surtv/playlist.m3u8
 #EXTINF:-1 tvg-id="TVUniversalUruguay.uy@SD" tvg-logo="https://i.imgur.com/KD4aZ7W.jpeg" group-title="🇺🇾 Uruguay",TV Universal Uruguay
 https://stream.universal.org.uy/hls/0/stream.m3u8
 
-#EXTINF:-1 tvg-id="canal4juanlacaze.uy" tvg-name="UY: CANAL 4 SALTO" tvg-logo="https://archive.org/download/tvlogos/FLAG%20-%20Uruguay.png" group-title="LAT | URUGUAY",UY: CANAL 4 SALTO
-http://tvpanel.one:80/live/v_rnbluvher@yahoo.com/Bowling116/438411.ts
-
 # --- Brasil ---
 
 #EXTINF:-1 tvg-id="tv.cultura.br" tvg-name="TV Cultura" group-title="01 - Brasil",TV Cultura
