@@ -9,8 +9,8 @@ http://200.7.99.59:8000/play/a0gm/index.m3u8
 #EXTINF:-1 tvg-id="Canal.Telefé.(Argentina).ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-Telefe.png?raw=true" tvg-name="Telefe" group-title="Argentina",Telefe
 http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
 
-#EXTINF:-1 tvg-id="El Nueve" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-Nueve.png?raw=true" tvg-name="El Nueve" group-title="Argentina",El Nueve
-http://15.204.246.24:8080/elnueveHD/index.m3u8
+#EXTINF:-1 tvg-id="EL NUEVE.ar" tvg-name="El Nueve" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684343409/r6vbn4n6dfsem4thbh7g.png" group-title="AIRE - ARGENTINA",El Nueve
+https://nameless-resonance-f644.javimarki.workers.dev/12.m3u8
 
 #EXTINF:-1 tvg-id="Canal.America.TV.(Argentina).ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/america-ar.png?raw=true" tvg-country="AR" tvg-name="America TV" group-title="Argentina",America TV
 http://181.115.239.66:8000/play/a00i/index.m3u8
@@ -31,14 +31,19 @@ https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
 #EXTVLCOPT:http-reconnect=true
 http://45.134.141.161:2200/ARG/A24/index.m3u8
 
-#EXTINF:-1 tvg-id="C5N" tvg-logo="https://github.com/CINECITY2023/cinecity/blob/a2909ca32b47b29df8a65d0675e330b66313c7c9/logos/noticias/CHc5n.png?raw=true" tvg-name="C5N" group-title="Noticias",C5N
-http://181.209.91.106:2222/Live/37e7049953fc633d988909c9a24e0a65/c5n.playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="C5N" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/C5N_logo_2021.png/240px-C5N_logo_2021.png" group-title="Noticias",C5N
+https://pbs.github.io/test-streams/pbs/test-pattern/pbs-bars-AVC-720p.m3u8
 
-#EXTINF:-1 tvg-id="La Nación" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-LN.png?raw=true" tvg-name="LN+" group-title="Noticias",LN+
-http://181.209.91.106:2222/Live/120e4c580311c6685df90ec4dca2c0b1/lntv.playlist.m3u8
+#EXTINF:-1 tvg-id="LN+.ar" tvg-name="LN+" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344457/fcjc3stfsqmhfiwhg3gl.png" group-title="Noticias",LN+
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+https://joy.nx-pc.edge-apps.net/hls/aembp-3e3j8-epcp7-9n39b.m3u8
 
 #EXTINF:-1 tvg-id="26 TV" tvg-logo="https://github.com/dvds1151/AR-TV/blob/1fa1197012d99e88de377288070c9a17c3ad6048/icons/02-Canal26.png?raw=true" tvg-name="Canal 26" group-title="Noticias",Canal 26
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
+
+#EXTINF:-1 tvg-id="Canal.Crónica.HD.ar" tvg-name="Crónica" tvg-logo="" group-title="Noticias",Crónica
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://g1.vxral-hor.transport.edge-access.net/a14/ngrp:cronicatv_video1-100044_all/playlist.m3u8?sense=true
 
 #EXTINF:-1 tvg-id="ElNueve.ar@SD" tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="🇦🇷 Argentina",El Nueve (1080p)
 http://15.204.246.24:8080/elnueveHD/index.m3u8
@@ -59,6 +64,15 @@ https://stream1.sersat.com/hls/garagetv.m3u8
 https://cloud.tvomix.com/CUMBIAMIX/index.m3u8
 
 # --- Deportes ---
+
+#EXTINF:-1 tvg-id="Canal.TyC.Sports.ar" tvg-name="TyC Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/TyC_Sports_logo.svg/240px-TyC_Sports_logo.svg.png" group-title="DEPORTES - ARGENTINA",TyC Sports
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TyCSports.ar" tvg-name="TyC Sports 2" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TyC.png?raw=true" group-title="DEPORTES - ARGENTINA",TyC Sports 2
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TyCSportsUSA.ar@SD" tvg-name="TyC Sports Internacional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/TyC_Sports_logo.svg/240px-TyC_Sports_logo.svg.png" group-title="DEPORTES - ARGENTINA",TyC Sports Internacional
+http://45.170.130.224:8000/play/a020/index.m3u8
 
 #EXTINF:-1 tvg-id="TyC Sports Fan" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TyC.png?raw=true" group-title="Deportes",TyC Sports Fan
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
@@ -86,6 +100,53 @@ http://200.48.65.77:8000/play/a023
 
 #EXTINF:-1 tvg-id="TNTSports.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" group-title="Sports",TNT Sports (Argentina) SD (576p)
 http://181.78.79.131:8000/play/a0mo
+
+#EXTINF:-1 tvg-id="TNT SPORTS PREMIUM.ar" tvg-name="TNT Sports Premium" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFGKqUAU9_m8xAypVgs44ZuoQCaMoaXAMvLHC0YRY_bD6LLYCTFXLw18eYTN1zV2TkR1P3E4mIPlyYus7nOEkk0ws29Gc2uyQj-X_0-qvWsxa5NAGE7lnCsJMThrgOoBdE930AxpzpXQyHfkr2M3oBvFUvKXvTt-Yo-5uBmbHUTzwKntbgwJhcTrF0nEs/s200/472970723_600071056130905_7686830705336578560_n.png" group-title="DEPORTES - ARGENTINA",TNT Sports Premium
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+https://joy.nx-pc.edge-apps.net/hls/hg35c-k15n6-nn351-lje0m.m3u8
+
+#EXTINF:-1 tvg-id="Canal.TNT.Sports.(Argentina).ar" tvg-name="TNT Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" group-title="DEPORTES - ARGENTINA",TNT Sports
+http://192.141.98.91:8000/play/a1ya/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="DSports" tvg-logo="https://docdog.top/logo/countries/argentina/directvsports.png" group-title="DEPORTES - ARGENTINA",DSports
+https://s2.bufaloweb.com/bufalo9/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="DSports 2" tvg-logo="" group-title="DEPORTES - ARGENTINA",DSports 2
+http://45.188.229.33:8000/play/a1ix/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="DSports Plus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="DEPORTES - ARGENTINA",DSports Plus
+http://190.117.20.37:8000/play/a0hx/index.m3u8
+
+#EXTINF:-1 tvg-id="DeporTV.ar@SD" tvg-name="DeporTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Deportv_logo.svg/240px-Deportv_logo.svg.png" group-title="DEPORTES - ARGENTINA",DeporTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+https://joy.nx-pc.edge-apps.net/hls/e1okh-afcc2-ejm6-h8gdj.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="TNT Sports Premium (INT)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",TNT Sports Premium (INT)
+http://170.247.204.9:8000/play/a048/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Claro Sports FAST" tvg-logo="https://images.pluto.tv/channels/6320d2755e54db000783fd87/colorLogoPNG_1791496367503.png" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",Claro Sports FAST
+https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Claro Sports 2 SD" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",Claro Sports 2 SD
+http://45.5.118.152:8000/play/a0ah/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Claro Sports 1 HD" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",Claro Sports 1 HD
+http://45.5.118.152:8000/play/a0bi/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="DSports (MPV) [Opc. 2]" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",DSports (MPV) [Opc. 2]
+http://190.117.20.37:8000/play/a08d/index.m3u
+
+#EXTINF:-1 tvg-id="" tvg-name="TNT Sports SD [Opc.3]" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",TNT Sports SD [Opc.3]
+http://190.119.205.14:8000/play/a11f/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="DSports (MPV) [Opc. 3]" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",DSports (MPV) [Opc. 3]
+http://181.224.255.210:8001/play/a0s8/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="" tvg-name="DSports (MPV) [Opc. 4]" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",DSports (MPV) [Opc. 4]
+http://45.186.254.75:8000/play/a0en/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Claro Sports 2 HD (México)" tvg-logo="" group-title="DEPORTES - LIGA ARG / COPAS (MUNDO)",Claro Sports 2 HD (México)
+http://181.119.177.253:8000/play/a00u/index.m3u8
 
 #EXTINF:-1 tvg-id="NBA TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" tvg-name="NBA TV" group-title="Deportes",NBA TV
 http://23.237.104.106:8080/USA_NBA/index.m3u8
