@@ -178,6 +178,9 @@ http://capitan.salami.dtwscesp1.top:8080/es8401756727989316/b6d1c2cb36a4/76443
 #EXTINF:-1 tvg-id="DAZN2.es" tvg-name="DAZN 2" tvg-logo="http://imgfz.com/i/Y1ltIru.jpeg" group-title="Deportes" tvg-group="Deportes",DAZN 2
 http://capitan.salami.dtwscesp1.top:8080/es8401756727989316/b6d1c2cb36a4/76446
 
+#EXTINF:-1 tvg-id="GolfChannelLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Golf_Channel_Logo.png/512px-Golf_Channel_Logo.png" group-title="03 - Deportes",Golf Channel
+http://neospaxy.top:8080/8931757852918979/919aa5d4030f/10020
+
 # --- Infantiles ---
 
 #EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@SouthAtlanticHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Animation;Kids",Cartoon Network Latin America
@@ -383,6 +386,21 @@ http://201.216.147.90:8729/play/a0pa
 
 #EXTINF:-1 tvg-id="Canal.DW.(Latinoamérica).ar" tvg-logo="https://raw.githubusercontent.com/reynaldo1311/logos/main/dw_español.png" tvg-name="DW Español" group-title="Noticias",DW Español
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream05/streamPlaylist.m3u8
+
+#EXTINF:-1 tvg-id="TVEInternacionalAmerica.es" tvg-name="TVE Internacional América" tvg-logo="https://i.ibb.co/RpKLCMvp/tve.png" group-title="05 - Internacionales",TVE Internacional América
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
+
+#EXTINF:-1 tvg-id="France24.fr@Spanish" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png" group-title="05 - Internacionales",France 24 Español
+https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/1nN4rEP.png" tvg-id="RaiItalia.it" group-title="05 - Internacionales",RAI Italia
+https://d3k8wzt41aflvx.cloudfront.net/RAISA/Live.m3u8
+
+#EXTINF:-1 tvg-id="CNNInternational.us" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png" group-title="05 - Internacionales",CNN International
+https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/e8067c73258cca33e7472c6bd0718ec0ee7bc053/aviso-multicanarg/index.m3u8
+
+#EXTINF:-1 tvg-id="DW.de@Espanol" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="05 - Internacionales",DW Español
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 
 
 # --- Series ---
